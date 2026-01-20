@@ -1,0 +1,669 @@
+/*Bienvenida*/
+.contenedor-bienvenida{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contenedor-info-bienvenida{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.titulos{
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+.Bienvenida1,
+.Bienvenida2{
+    margin-top: 4vh;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bolder;
+    color:black;
+}
+.Bienvenida2{
+    margin-left: 10px;
+    color:#3E5C76;
+    font-style: italic;
+}
+.TextN{
+    margin: 5vh auto;
+    width: 90%;
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    color:#192a38;
+}
+.Titulo1,
+.Subtitulo1{
+    text-align: center;
+    font-size: large;
+
+}
+.navegacion{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 6vh;
+}
+.Boton1{
+    width: 50%;
+    padding: 10px;
+    border-radius: 5px;
+    background: #3E5C76;
+    color: white;
+    font-size: large;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+}
+/*Estilos de Personal Perfil*/
+.contenedor-perfil{
+    justify-content: center;
+}
+.titulo-perfil{
+    margin-top: 1vh;
+    text-align: center;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.contenedor-foto-perfil,
+.contenedor-info-perfil,
+.contenedor-info-personal{
+    margin: auto;
+    width: 70%;
+    margin-top: 2vh;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+}
+.foto-perfil{
+    background: white;
+    width: 40%;
+    height: 40vh;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.foto-perfil i{
+    font-size: 25vh;
+    color: #3E5C76;
+}
+.botones-perfil{
+    display: flex;
+    margin-top: 5vh;
+    justify-content: center;
+}
+.boton-eliminar-fperfil,
+.boton-agregar-fperfil{
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+    font-size: large;
+    font-weight: bold;
+    transition: transform 0.2s;
+    color: #F8F6F2;
+}
+.boton-eliminar-fperfil{
+    background: red;
+    margin-right: 10px;
+}
+.boton-agregar-fperfil{
+    background: #3E5C76;
+    margin-left: 10px;
+    
+}
+.boton-eliminar-fperfil:hover,
+.boton-agregar-fperfil:hover{
+    transform: scale(1.1);
+}
+.contenedor-info-personal{
+    border-radius: 10px 10px 0 0;
+}
+.titulo1{
+    font-size: x-large;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: center;
+    color: black;
+}
+.contenedor-texto{
+    display: flex;
+    width: 100%;
+}
+.texto1{
+    width: 50%;
+    margin: 10px;
+    font-weight: bold;
+    text-align: right;
+}
+.texto2{
+    width: 50%;
+    margin: 10px;
+    text-align: left;
+    color: #192a38;
+}
+.input-nombre-completo,
+.input-numero-telefonico,
+.input-email-usuario{
+    width: 100%;
+    border-bottom: #3E5C76 1px solid;
+    color: black;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    padding: 5px;
+    padding-left: 10px;
+    font-size: large;
+    border-radius: 5px;
+    border: none;
+}
+.input-nombre-completo:hover,
+.input-numero-telefonico:hover,
+.input-email-usuario:hover{
+    cursor: text;
+}
+.input-nombre-completo::placeholder,
+.input-numero-telefonico::placeholder,
+.input-email-usuario::placeholder{
+    color: #192a38;
+}
+.input-nombre-completo:focus,
+.input-numero-telefonico:focus,
+.input-email-usuario:focus {
+    outline: none;
+    border-bottom: #4285F4 1px solid;
+    box-shadow: 0 0 2px 2px rgba(66, 133, 244,0.5);
+}
+.texto3{
+    font-size: large;
+    margin-bottom: 10px;
+}
+.cambiar-datos-personales{
+    width: 70%;
+    margin: auto 15%;
+    background: #3E5C76;
+    color: white;
+    padding: 10px;
+    border-radius: 0 0 10px 10px;
+    font-size: x-large;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+}
+.cambiar-datos-personales:hover{
+    background: #2c3e50;
+}
+/*Perfil Profesional*/
+.contenedor-informacion{
+    margin: auto;
+    margin-top: 2vh;
+    background: #d1e9ff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+}
+/* Consultar pacientes*/
+.titulo2{
+    margin: 2vh;
+    text-align: center;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+table{
+    margin: auto;
+    width: 100%;
+    border: 1px solid #4285F4 ;
+    border-radius: 10px;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+    overflow: hidden; 
+    border-collapse: separate; 
+    border-spacing: 0;
+}
+thead{
+    font-size: large;
+    color: #192a38;
+    background: #d1e9ff;
+    padding: 5px;
+}
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #4285F4;
+}
+.ultimo-td td {
+    border-bottom: none; 
+}
+.acciones-tabla-usuarios{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 5vh 0;
+}
+.contenedor-buscar-usuarios{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.buscar-usuarios{
+    width: 60%;
+    margin: auto;
+    padding: 5px;
+    border: 2px solid #4285F4;
+    border-radius: 10px;
+    display: flex;
+}
+
+.buscar-usuario-button{
+    width: 10%;
+}
+.buscar-usuario-input{
+    width: 80%;
+}
+.buscar-usuario-input:focus{
+    outline: none;
+}
+.buscar-usuario-cancel{
+    width: 10%;
+}
+.descargar-lista-usuarios{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.descargar-lista-usuarios-button{
+    width: 50%;
+    background: #4285F4;
+    color: white;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: large;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+}
+.acciones-usuarios{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.boton-ver-usuario{
+    background: #192a38;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: medium;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-ver-usuario i {
+    font-size: 16px;
+}
+
+.boton-ver-usuario:hover {
+    background: #2a3f52;
+}
+.boton-activar-usuario{
+    background: green;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: medium;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-activar-usuario i {
+    font-size: 16px;
+}
+
+.boton-activar-usuario:hover {
+    background: #2e7d32;
+}
+.boton-desactivar-usuario{
+    background: red;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: medium;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-desactivar-usuario i {
+    font-size: 16px;
+}
+
+.boton-desactivar-usuario:hover {
+    background: #d32f2f;
+}
+.boton-descargar-usuario{
+    background: #4285F4;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: medium;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-descargar-usuario i {
+    font-size: 16px;
+}
+
+.boton-descargar-usuario:hover {
+    background: #357ae8;
+}
+.boton-rol-usuario{
+    background: #3E5C76;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: medium;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-rol-usuario i {
+    font-size: 16px;
+}
+
+.boton-rol-usuario:hover {
+    background: #4a6b8a;
+}
+/*Usuarios activos*/
+
+/*Chats*/
+.contenedor-contacto{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.contenedor-chats{
+    width: 100%;
+    display: flex;
+    border: 2px solid #4285F4;
+    border-radius: 10px;
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+}
+.chats-disponibles{
+    padding: 10px;
+    width: 30%;
+    border-right: 2px solid #4285F4;
+    
+}
+.contacto-chat{
+    width: 100%;
+    display: flex;
+    background: #d1e9ff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    align-items: center;
+}
+.imagen-contacto{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.nombre-contacto{
+    margin-left: 10px;
+    font-size: large;
+    font-weight: bold;
+    color:#192a38;
+}
+.chat{
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.contenedor-mensajes{
+    width: 100%;
+    flex: 1;
+    border-radius: 10px;
+    padding: 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+}
+.mensaje-recibido{
+    background: #d1e9ff;
+    padding: 10px;
+    border-radius: 0 10px 10px 10px;
+    margin-bottom: 10px;
+    width: fit-content;
+    max-width: 60%;
+}
+.mensaje-enviado{
+    background: #4285F4;
+    color: white;
+    padding: 10px;
+    border-radius: 10px 0 10px 10px;
+    margin-bottom: 10px;
+    width: fit-content;
+    max-width: 60%;
+    align-self: flex-end;
+}
+.contenedor-mandar-mensaje{
+    width: 100%;
+    display: flex;
+    padding: 5px;
+}
+.input-mensaje{
+    width: 85%;
+    padding: 10px;
+    border: 2px solid #4285F4;
+    border-radius: 30px 0 0 30px;
+}
+.input-mensaje:focus{
+    outline: none;
+}
+.boton-enviar-mensaje{
+    width: 15%;
+    background: #4285F4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    border: none;
+    border-radius: 0 30px 30px 0;
+    font-size: large;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+.boton-enviar-mensaje:hover{
+    color: #192a38;
+}
+.enviar-icono{
+    font-size: x-large;
+}
+/*Editar información*/
+.agregar-informacion{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.boton-agregar{
+    background: #3E5C76;
+    color: white;
+    padding: 8px;
+    margin: 3vh auto;
+    border-radius: 5px;
+    font-size: medium;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+}
+.boton-agregar:hover{
+    background: #4285F4;
+}
+.form-editar-informacion{
+    width: 100%;
+    padding: 20px;
+    border: 2px solid #4285F4;
+    border-radius: 10px 10px 0 0;
+    border-bottom: none;
+}
+.area-agregar-informacion{
+    width: 100%;
+    padding: 10px;
+    font-size: large;
+    display: flex;
+    flex-direction: column;
+}
+.texto-agregar-informacion{
+    margin-bottom: 10px;
+    font-size: large;
+}
+.input-agregar-informacion{
+    width: 100%;
+    padding: 10px;
+    font-size: large;
+    border: 1px solid #192a38;
+    border-radius: 5px;
+    color: black;
+}
+.input-agregar-informacion:focus{
+    outline: none;
+}
+.boton-guardar-cambios{
+    width: 100%;
+    background: #4285F4;
+    color: white;
+    padding: 8px;
+    border-radius: 0 0 20px 20px;
+    font-size: x-large;
+    font-weight: bold;
+    transition: background 0.2s;
+    box-shadow: 0  2px 4px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+.boton-guardar-cambios:hover{
+    background: #192a38;
+}
+/*Editar terapias*/
+.boton-agregar-terapia{
+    width: 60%;
+    font-size: large;
+}
+.titulo-agregar-terapia{
+    font-size: x-large;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.espacio-agregar-terapia{
+    padding: 20px;
+    border: 2px solid  #2c3e50;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+/*Soporte Técnico*/
+.icon-soporte{
+    width: 100%;
+    text-align: center;
+    margin: 4vh auto;
+    font-size: 50px;
+    color:#192a38;
+}
+.lista-soporte{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.soporte-email,
+.soporte-telefono{
+    width: 50%;
+    height: 170px;
+    margin: 20px;
+    border: 2px solid #4285F4;
+    border-radius: 10px;
+    text-align: center;
+}
+.soporte-email-text i,
+.soporte-telefono-text i{
+    margin: 0 10px;
+}
+.soporte-email-text,
+.soporte-telefono-text{
+    width: 100%;
+    height: 40%;
+    font-size: x-large;
+    font-weight: bold;
+    color:#d1e9ff;
+    background-color: #192a38;
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.soporte-email-contact,
+.soporte-telefono-contact{
+    width: 100%;
+    height: 60%;
+    font-size: x-large;
+    text-decoration: underline;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.soporte-email-contact:hover,
+.soporte-telefono-contact:hover{
+    cursor: pointer;
+}
+.titulo2{
+    margin: 2vh;
+    text-align: center;
+    font-size: xx-large;
+    font-weight: bolder;
+}
